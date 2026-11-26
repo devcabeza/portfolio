@@ -346,7 +346,7 @@
       "description": "Open-source modular toolkit and package engineered to accelerate backend service setup and streamline reactive UI integration across enterprise architectures.",
       "highlights": ["Laravel", "Livewire", "Capacitor", "Docker", "AI"],
       "github": "https://github.com/devcabeza/starter-kit",
-      "url": "https://laravertex.alejandrocabeza.dev"
+      "url": ""
     },
     {
       "name": "LaboratoryFast",
@@ -364,7 +364,7 @@
       "description": "Turn your bio visits into real clicks with smart links, micro-surveys, and real-time analytics. Create it in seconds.",
       "isPrivate": true,
       "highlights": ["Medical Exams", "SaaS", "B2B"],
-      "url": "https://gofastbio.alejandrocabeza.dev"
+      "url": "https://gofastbio.link"
     }
   ]
 }
