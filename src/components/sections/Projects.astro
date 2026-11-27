@@ -19,7 +19,7 @@ const t = useTranslations(lang)
             <article>
               <h3>
                 <a
-                  href={url}
+                  href={url || github}
                   target="_blank"
                   rel="noopener noreferrer"
                   title={t("projects.link", { name })}
@@ -28,7 +28,7 @@ const t = useTranslations(lang)
                 </a>
                 <a
                   class="visit no-print"
-                  href={url}
+                  href={url || github}
                   target="_blank"
                   rel="noopener noreferrer"
                   title={t("projects.link", { name })}
