@@ -5,7 +5,11 @@ import Phone from "@/icons/Phone.astro"
 import X from "@/icons/X.astro"
 import LinkedIn from "@/icons/LinkedIn.astro"
 import GitHub from "@/icons/GitHub.astro"
+import Instagram from "@/icons/Instagram.astro"
+import Threads from '@/icons/Threads.astro'
+import Tiktok from '@/icons/Tiktok.astro'
 import WorldMap from "@/icons/WorldMap.astro"
+
 import Stackoverflow from "@/icons/Stackoverflow.astro"
 import type { SocialIcon } from "@/types"
 
@@ -19,7 +23,10 @@ const SOCIAL_ICONS: SocialIcon = {
   GitHub,
   LinkedIn,
   X,
-  Stackoverflow
+  Stackoverflow,
+    Instagram,
+    Threads,
+    Tiktok
 }
 
 const linkedInfo = profiles.find(({ network }) => network === "LinkedIn")

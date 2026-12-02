@@ -29,14 +29,29 @@
         "network": "GitHub",
         "username": "devcabeza",
         "url": "https://github.com/devcabeza"
+      },
+      {
+        "network": "Instagram",
+        "username": "alejocabeza.dev",
+        "url": "https://www.instagram.com/alejocabeza.dev"
+      },
+      {
+        "network": "Threads",
+        "username": "alejocabeza.dev",
+        "url": "https://www.threads.com/@alejocabeza.dev"
+      },
+      {
+        "network": "Tiktok",
+        "username": "Cabeza Alejandro",
+        "url": "https://www.tiktok.com/@alejocabeza.dev"
       }
     ]
   },
   "work": [
     {
-      "name": "Aludespa Group",
+      "name": "Architecture Sector Company",
+      "confidential": true,
       "position": "Senior Full Stack Software Engineer & DevOps",
-      "url": "https://erp.aludespagroup.com/login",
       "startDate": "2025-05-01",
       "endDate": null,
       "summary": "Led architecture design and end-to-end development of enterprise resource planning (ERP) systems, unifying complex backend business logic with reactive and interactive user interfaces; Created dynamic, modular frontend components that reduced unnecessary browser reloads and optimized Time to Interactive (TTI); Designed and deployed automated CI/CD pipelines and Docker orchestration, cutting production deployment times and ensuring continuous availability; Comprehensive performance optimization: reduced latency on critical endpoints using Redis and minimized frontend asset sizes through modern bundling.",
@@ -52,11 +67,12 @@
       "highlights": ["Started the company"]
     },
     {
-      "name": "AthenadeXFi & Miocondo",
+      "name": "Fintech Sector Company",
+      "confidential": true,
       "position": "Full Stack Software Engineer & Team Lead",
       "startDate": "2023-03-01",
       "endDate": "2024-05-01",
-      "summary": "Provided technical leadership across the design, development, and launch of the MioCondo property management product, covering both the interactive user dashboard and backend core; Built complex dashboards featuring reactive data tables, real-time interactive filters, and visual analytics reporting; Deployed secure infrastructure and CI/CD automation pipelines for Web3/DeFi applications adhering to strict data protection standards and Linux server hardening; Mentored engineering team members to enforce clean architecture, automated testing, and code quality standards.",
+      "summary": "Provided technical leadership across the design, development, and launch of the property management product, covering both the interactive user dashboard and backend core; Built complex dashboards featuring reactive data tables, real-time interactive filters, and visual analytics reporting; Deployed secure infrastructure and CI/CD automation pipelines for Web3/DeFi applications adhering to strict data protection standards and Linux server hardening; Mentored engineering team members to enforce clean architecture, automated testing, and code quality standards.",
       "highlights": ["Started the company"]
     },
     {
@@ -334,7 +350,6 @@
       "isActive": true,
       "inPrivate": true,
       "description": "Full-stack platform for the resilient dispatch and automation of multi-channel notifications, featuring a reactive web dashboard for real-time analytics and a fault-tolerant backend engine.",
-      "github": "",
       "highlights": ["Email", "Laravel", "Livewire", "CI/CD", "Docker"],
       "url": "https://sendrix.alejandrocabeza.dev"
     },
@@ -343,9 +358,9 @@
       "inBuilding": false,
       "isActive": true,
       "inPrivate": false,
+      "github": "https://github.com/devcabeza/starter-kit",
       "description": "Open-source modular toolkit and package engineered to accelerate backend service setup and streamline reactive UI integration across enterprise architectures.",
-      "highlights": ["Laravel", "Livewire", "Capacitor", "Docker", "AI"],
-      "github": "https://github.com/devcabeza/starter-kit"
+      "highlights": ["Laravel", "Livewire", "Capacitor", "Docker", "AI"]
     },
     {
       "name": "LaboratoryFast",

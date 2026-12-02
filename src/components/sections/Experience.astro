@@ -12,17 +12,18 @@ const t = useTranslations(lang)
 <Section title={t("experience.title")}>
   <ul>
     {
-      work.map(({ name, startDate, endDate, position, summary, url }) => (
+      work.map(({ name, startDate, endDate, position, summary, url, confidential }) => (
         <li>
           <Entry
             lang={lang}
             title={name}
-            url={url}
+            url={confidential ? undefined : url}
             linkTitle={t("experience.link", { name })}
             subtitle={position}
             startDate={startDate}
             endDate={endDate}
             summary={summary}
+            confidential={confidential}
           />
         </li>
       ))

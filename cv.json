@@ -29,14 +29,29 @@
         "network": "GitHub",
         "username": "devcabeza",
         "url": "https://github.com/devcabeza"
+      },
+      {
+        "network": "Instagram",
+        "username": "alejocabeza.dev",
+        "url": "https://www.instagram.com/alejocabeza.dev"
+      },
+      {
+        "network": "Threads",
+        "username": "alejocabeza.dev",
+        "url": "https://www.threads.com/@alejocabeza.dev"
+      },
+      {
+        "network": "Tiktok",
+        "username": "Cabeza Alejandro",
+        "url": "https://www.tiktok.com/@alejocabeza.dev"
       }
     ]
   },
   "work": [
     {
-      "name": "Aludespa Group",
+      "name": "Empresa del Sector Arquitectonico",
+      "confidential": true,
       "position": "Senior Full Stack Software Engineer & DevOps",
-      "url": "https://erp.aludespagroup.com/login",
       "startDate": "2025-05-01",
       "endDate": null,
       "summary": "Liderazgo en el diseño de arquitectura y desarrollo end-to-end de sistemas de gestión empresarial (ERP), unificando lógica de negocio compleja en el backend con interfaces de usuario reactivas e interactivas; Creación de componentes frontend dinámicos y modulares, reduciendo recargas innecesarias del navegador y optimizando los tiempos de interacción del usuario (TTI); Diseño e implementación de pipelines de CI/CD automatizados y orquestación con Docker, reduciendo el tiempo de despliegue a producción y garantizando disponibilidad continua; Optimización integral de rendimiento: reducción de latencia en endpoints críticos mediante Redis y reducción de peso de assets frontend mediante bundling moderno.",
@@ -52,11 +67,12 @@
       "highlights": ["Starcted the company"]
     },
     {
-      "name": "AthenadeXFi & Miocondo",
+      "name": "Empresa del Sector Fintech",
       "position": "Full Stack Software Engineer & Team Lead",
+      "confidential": true,
       "startDate": "2023-03-01",
       "endDate": "2024-05-01",
-      "summary": "Liderazgo técnico en el diseño, desarrollo e implementación del producto de administración de propiedades MioCondo, abarcando tanto el panel interactivo del usuario como el núcleo backend; Construcción de dashboards complejos con tablas de datos reactivas, filtros interactivos en tiempo real y reportes analíticos visuales; Despliegue de infraestructura segura y pipelines de automatización (CI/CD) para aplicaciones Web3/DeFi bajo estrictos estándares de protección de datos y hardening de servidores Linux; Mentoría técnica del equipo de ingeniería, garantizando estándares de calidad de código, pruebas y arquitectura limpia.",
+      "summary": "Liderazgo técnico en el diseño, desarrollo e implementación del producto de administración de propiedades, abarcando tanto el panel interactivo del usuario como el núcleo backend; Construcción de dashboards complejos con tablas de datos reactivas, filtros interactivos en tiempo real y reportes analíticos visuales; Despliegue de infraestructura segura y pipelines de automatización (CI/CD) para aplicaciones Web3/DeFi bajo estrictos estándares de protección de datos y hardening de servidores Linux; Mentoría técnica del equipo de ingeniería, garantizando estándares de calidad de código, pruebas y arquitectura limpia.",
       "highlights": ["Started the company"]
     },
     {
@@ -335,7 +351,6 @@
       "description": "Automatiza el envío de correos y alertas para tus apps sin que caigan en spam ni se caiga el servidor. Configúralo en 5 minutos.",
       "isPrivate": true,
       "highlights": ["Email", "Laravel", "Livewire", "CI/CD", "Docker"],
-      "github": "",
       "url": "https://sendrix.alejandrocabeza.dev"
     },
     {
@@ -368,4 +383,3 @@
     }
   ]
 }
-

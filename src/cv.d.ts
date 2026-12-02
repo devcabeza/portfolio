@@ -42,11 +42,12 @@ interface Profiles {
 interface Work {
   name: string
   position: string
-  url: string
+  url?: string
   startDate: DateStr
   endDate: DateStr | null
   summary: string
   highlights: Highlight
+  confidential?: boolean
 }
 
 type DateStr = `${string}-${string}-${string}`
